@@ -1,0 +1,9 @@
+{
+  "exported": true,
+  "runtime_available": true,
+  "onnx_path": "D:\\ML_Labs\\lab08\\results\\baseline.onnx",
+  "max_abs_difference": 3.814697265625e-06,
+  "tolerance": 0.0001,
+  "within_tolerance": true,
+  "onnx_latency_ms_per_image": 0.5053378125012387
+}

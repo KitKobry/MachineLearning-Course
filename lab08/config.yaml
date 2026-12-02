@@ -1,0 +1,39 @@
+seed: 42
+device: cpu
+
+data:
+  root: ./data
+  batch_size: 128
+  num_workers: 0
+  calibration_samples: 500
+
+model:
+  # Paths are relative to the repository root.
+  baseline_checkpoint: lab07/results/baseline.pt
+  pruned_checkpoint_candidates:
+    - lab07/results/pruned/structured_25.pt
+    - lab07/results/pruned/structured_25.pth
+    - lab07/results/pruned/global_50.pt
+  distilled_checkpoint_candidates:
+    - lab07/results/students/student_distilled.pt
+    - lab07/results/student_distilled.pt
+    - lab07/results/distilled.pt
+
+quantization:
+  backend: x86   # x86/fbgemm for Intel/AMD; qnnpack for ARM/Apple Silicon
+  manual_tensor: conv1.weight
+  onnx_opset: 17
+  onnx_tolerance: 0.0001
+
+benchmark:
+  warmup_batches: 5
+  measured_batches: 30
+
+project_milestone:
+  enabled: true
+  openml_dataset: adult
+  test_size: 0.30
+  random_state: 42
+  target_column: class
+  model_output: lab08/results/project_baseline.joblib
+  metrics_output: lab08/results/metrics.json

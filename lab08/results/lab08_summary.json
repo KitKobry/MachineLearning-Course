@@ -1,0 +1,95 @@
+{
+  "fashion_mnist_variants": [
+    {
+      "variant": "baseline",
+      "accuracy": 0.9113,
+      "latency_ms_per_image": 0.7225200199987739,
+      "samples": 10000,
+      "size_bytes": 4591302,
+      "status": "ok"
+    },
+    {
+      "variant": "pruned",
+      "accuracy": 0.9159,
+      "latency_ms_per_image": 0.5719384400174021,
+      "samples": 10000,
+      "size_bytes": 3380940,
+      "status": "ok"
+    },
+    {
+      "variant": "distilled",
+      "accuracy": 0.9,
+      "latency_ms_per_image": 0.4445016900077462,
+      "samples": 10000,
+      "size_bytes": 477444,
+      "status": "ok"
+    },
+    {
+      "variant": "baseline_dynamic_quant",
+      "accuracy": 0.9105,
+      "latency_ms_per_image": 0.9988060700008645,
+      "samples": 10000,
+      "size_bytes": 1431148,
+      "status": "ok"
+    },
+    {
+      "variant": "pruned_dynamic_quant",
+      "accuracy": 0.9161,
+      "latency_ms_per_image": 1.0265038999961689,
+      "samples": 10000,
+      "size_bytes": 1007212,
+      "status": "ok"
+    },
+    {
+      "variant": "distilled_dynamic_quant",
+      "accuracy": 0.8993,
+      "latency_ms_per_image": 0.7075999999884516,
+      "samples": 10000,
+      "size_bytes": 179500,
+      "status": "ok"
+    },
+    {
+      "variant": "baseline_static_quant",
+      "accuracy": 0.9118,
+      "latency_ms_per_image": 0.8266263300087303,
+      "samples": 10000,
+      "size_bytes": 1170928,
+      "calibration_samples": 500,
+      "status": "ok"
+    }
+  ],
+  "onnx_validation": {
+    "exported": true,
+    "runtime_available": true,
+    "onnx_path": "D:\\ML_Labs\\lab08\\results\\baseline.onnx",
+    "max_abs_difference": 3.814697265625e-06,
+    "tolerance": 0.0001,
+    "within_tolerance": true,
+    "onnx_latency_ms_per_image": 0.5053378125012387
+  },
+  "adult_income_project_milestone": {
+    "project": "Adult Income classification (Lab 4 pipeline milestone)",
+    "dataset": "OpenML adult v2",
+    "rows": 48842,
+    "features_after_engineering": 16,
+    "train_samples": 34189,
+    "test_samples": 14653,
+    "split": "stratified 70/30; preprocessing fitted on training split only",
+    "model": "LogisticRegression(max_iter=2000)",
+    "accuracy": 0.8568893741895858,
+    "precision": 0.7522377372001432,
+    "recall": 0.5992584141471763,
+    "f1": 0.6670900142879822,
+    "roc_auc": 0.9085494980704621,
+    "feature_engineering": [
+      "capital_net",
+      "hours_per_age"
+    ],
+    "note": "Metrics are freshly computed; they may differ from Lab 4 due to split and pipeline details."
+  },
+  "notes": [
+    "Missing optional Lab 7 checkpoints are marked as skipped.",
+    "Static quantization is calibrated on a representative training subset.",
+    "Use the measured results and target platform constraints to select a deployment variant."
+  ]
+}

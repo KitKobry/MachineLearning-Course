@@ -1,0 +1,20 @@
+{
+  "project": "Adult Income classification (Lab 4 pipeline milestone)",
+  "dataset": "OpenML adult v2",
+  "rows": 48842,
+  "features_after_engineering": 16,
+  "train_samples": 34189,
+  "test_samples": 14653,
+  "split": "stratified 70/30; preprocessing fitted on training split only",
+  "model": "LogisticRegression(max_iter=2000)",
+  "accuracy": 0.8568893741895858,
+  "precision": 0.7522377372001432,
+  "recall": 0.5992584141471763,
+  "f1": 0.6670900142879822,
+  "roc_auc": 0.9085494980704621,
+  "feature_engineering": [
+    "capital_net",
+    "hours_per_age"
+  ],
+  "note": "Metrics are freshly computed; they may differ from Lab 4 due to split and pipeline details."
+}
