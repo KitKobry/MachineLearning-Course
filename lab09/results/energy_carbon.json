@@ -1,0 +1,18 @@
+{
+  "training": {
+    "project": "fresh Fashion-MNIST training run",
+    "epochs": 1,
+    "steps": 469,
+    "duration_seconds": 172.01627700000245,
+    "emissions_kg_co2eq": 0.00029441152124838637,
+    "note": "CodeCarbon estimate for configured epoch count."
+  },
+  "inference": {
+    "project": "Fashion-MNIST inference run",
+    "samples": 1000,
+    "duration_seconds": 0.7379523999989033,
+    "emissions_kg_co2eq": 1.2642555862821299e-06,
+    "note": "CodeCarbon estimate, not direct wall-power measurement."
+  },
+  "status": "ok"
+}

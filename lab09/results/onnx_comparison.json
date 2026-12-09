@@ -1,0 +1,23 @@
+{
+  "warmup_runs": 10,
+  "repetitions": 100,
+  "input_shape": [
+    1,
+    1,
+    28,
+    28
+  ],
+  "torch_p50_ms": 1.5367000014521182,
+  "torch_p95_ms": 1.8665100007638102,
+  "torch_std_ms": 0.17551183872498266,
+  "onnx_p50_ms": 0.727250000636559,
+  "onnx_p95_ms": 0.9871599977486767,
+  "onnx_std_ms": 0.1146426092638691,
+  "absolute_median_difference_ms": 0.8094500008155592,
+  "combined_std_ms": 0.20963619294256536,
+  "difference_exceeds_combined_std": true,
+  "max_abs_output_difference": 1.9073486328125e-06,
+  "outputs_close_at_1e-4": true,
+  "interpretation_note": "Descriptive variability comparison, not a formal significance test.",
+  "status": "ok"
+}

@@ -1,0 +1,175 @@
+{
+  "lab": 9,
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+    "logical_cpu_count": 8,
+    "torch_version": "2.3.1+cpu",
+    "torch_threads_default": 4
+  },
+  "latency": {
+    "count": 100,
+    "mean_ms": 1.9087839998610434,
+    "std_ms": 0.4035841723004406,
+    "p50_ms": 1.7949499997484963,
+    "p95_ms": 2.920864997940953,
+    "p99_ms": 3.279452000460879,
+    "min_ms": 1.4953999998397194,
+    "max_ms": 3.324199999042321,
+    "cold_start_ms": 344.1248999988602,
+    "warmup_runs": 10,
+    "repetitions": 100
+  },
+  "throughput": [
+    {
+      "batch_size": 1,
+      "mean_batch_latency_ms": 1.5056233329232782,
+      "latency_ms_per_image": 1.5056233329232782,
+      "throughput_images_per_second": 664.1767420397415,
+      "repetitions": 30
+    },
+    {
+      "batch_size": 2,
+      "mean_batch_latency_ms": 2.4979699999676086,
+      "latency_ms_per_image": 1.2489849999838043,
+      "throughput_images_per_second": 800.65012791424,
+      "repetitions": 30
+    },
+    {
+      "batch_size": 4,
+      "mean_batch_latency_ms": 3.135423333151266,
+      "latency_ms_per_image": 0.7838558332878165,
+      "throughput_images_per_second": 1275.7447958326536,
+      "repetitions": 30
+    },
+    {
+      "batch_size": 8,
+      "mean_batch_latency_ms": 4.807736666407436,
+      "latency_ms_per_image": 0.6009670833009295,
+      "throughput_images_per_second": 1663.984647058045,
+      "repetitions": 30
+    },
+    {
+      "batch_size": 16,
+      "mean_batch_latency_ms": 8.023799999500625,
+      "latency_ms_per_image": 0.501487499968789,
+      "throughput_images_per_second": 1994.067648869088,
+      "repetitions": 30
+    },
+    {
+      "batch_size": 32,
+      "mean_batch_latency_ms": 22.750726666708943,
+      "latency_ms_per_image": 0.7109602083346545,
+      "throughput_images_per_second": 1406.5484794745253,
+      "repetitions": 30
+    },
+    {
+      "batch_size": 64,
+      "mean_batch_latency_ms": 29.17245666612871,
+      "latency_ms_per_image": 0.4558196354082611,
+      "throughput_images_per_second": 2193.8502037200224,
+      "repetitions": 30
+    },
+    {
+      "batch_size": 128,
+      "mean_batch_latency_ms": 53.55347666712381,
+      "latency_ms_per_image": 0.41838653646190477,
+      "throughput_images_per_second": 2390.1342726191015,
+      "repetitions": 30
+    }
+  ],
+  "thread_scaling": [
+    {
+      "requested_threads": "1",
+      "threads": 1,
+      "mean_latency_ms": 1.706006000022171,
+      "p50_latency_ms": 1.6601000006630784,
+      "speedup_vs_one_thread": 1.0,
+      "ideal_linear_speedup": 1
+    },
+    {
+      "requested_threads": "2",
+      "threads": 2,
+      "mean_latency_ms": 1.6678549996140646,
+      "p50_latency_ms": 1.6403999979957007,
+      "speedup_vs_one_thread": 1.0228742908807626,
+      "ideal_linear_speedup": 2
+    },
+    {
+      "requested_threads": "4",
+      "threads": 4,
+      "mean_latency_ms": 1.5946570000232896,
+      "p50_latency_ms": 1.548750002257293,
+      "speedup_vs_one_thread": 1.069826301202864,
+      "ideal_linear_speedup": 4
+    },
+    {
+      "requested_threads": "8",
+      "threads": 8,
+      "mean_latency_ms": 1.7063509998115478,
+      "p50_latency_ms": 1.6599000009591691,
+      "speedup_vs_one_thread": 0.9997978142894312,
+      "ideal_linear_speedup": 8
+    },
+    {
+      "requested_threads": "max",
+      "threads": 8,
+      "mean_latency_ms": 1.6718910001509357,
+      "p50_latency_ms": 1.6130999974848237,
+      "speedup_vs_one_thread": 1.0204050382878762,
+      "ideal_linear_speedup": 8
+    }
+  ],
+  "roofline": [
+    {
+      "workload": "matrix_multiplication",
+      "size": 128,
+      "time_seconds": 0.00010420000035082921,
+      "operations_or_bytes": 4194304.0,
+      "achieved_flops_per_second": 40252437484.43636,
+      "achieved_gflops": 40.25243748443636
+    },
+    {
+      "workload": "matrix_multiplication",
+      "size": 256,
+      "time_seconds": 0.0009131000006163958,
+      "operations_or_bytes": 33554432.0,
+      "achieved_flops_per_second": 36747817300.78721,
+      "achieved_gflops": 36.74781730078721
+    },
+    {
+      "workload": "matrix_multiplication",
+      "size": 512,
+      "time_seconds": 0.005929999999352731,
+      "operations_or_bytes": 268435456.0,
+      "achieved_flops_per_second": 45267361893.642525,
+      "achieved_gflops": 45.26736189364252
+    },
+    {
+      "workload": "matrix_multiplication",
+      "size": 1024,
+      "time_seconds": 0.04080919999978505,
+      "operations_or_bytes": 2147483648.0,
+      "achieved_flops_per_second": 52622537271.28469,
+      "achieved_gflops": 52.62253727128469
+    },
+    {
+      "workload": "matrix_multiplication",
+      "size": 2048,
+      "time_seconds": 0.23259859999961918,
+      "operations_or_bytes": 17179869184.0,
+      "achieved_flops_per_second": 73860587226.3553,
+      "achieved_gflops": 73.8605872263553
+    },
+    {
+      "workload": "elementwise_add",
+      "size": 10000000,
+      "time_seconds": 0.00881544999901962,
+      "operations_or_bytes": 120000000,
+      "estimated_memory_bandwidth_bytes_per_second": 13612464481.48936,
+      "estimated_memory_bandwidth_gb_per_second": 13.612464481489361
+    }
+  ],
+  "energy_status": "ok",
+  "onnx_status": "ok"
+}
