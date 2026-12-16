@@ -153,4 +153,15 @@ The following local evidence has been collected:
 - Drift result saved in `lab10/monitoring/drift_result.json`.
 - Locust CSV results saved in `lab10/results/`.
 
-GitHub Actions passing and deliberately failing run links/screenshots remain to be added after the remote workflow demonstrations.
+## GitHub Actions CI Evidence
+
+**Successful CI run:**
+- Run #1: https://github.com/KitKobry/MachineLearning-Course/actions/runs/49814004600
+- Trigger: push to `main`
+- Result: Success. All tests passed.
+
+**Intentional CI failure demonstration:**
+- Run #2: https://github.com/KitKobry/MachineLearning-Course/actions/runs/49814576195
+- Trigger: manual `workflow_dispatch` with `demonstrate_failure=true`
+- Result: Expected failure. The complete test suite passed; only the final `Deliberate failure demonstration` step failed with exit code 1.
+- Purpose: demonstrate that CI correctly reports a deliberately failing pipeline.
