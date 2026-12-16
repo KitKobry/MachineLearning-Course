@@ -1,0 +1,11 @@
+{
+  "test": "two-sample Kolmogorov-Smirnov",
+  "feature": "per-image mean pixel intensity",
+  "sample_source": "simulated drift batch",
+  "statistic": 0.7504,
+  "p_value": 0.0,
+  "threshold": 0.01,
+  "drift_alert": true,
+  "reference_samples": 10000,
+  "recent_samples": 10000
+}

@@ -1,0 +1,41 @@
+name: Lab 10 CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      demonstrate_failure:
+        description: "Intentionally fail the final CI demonstration step"
+        required: true
+        type: boolean
+        default: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install fastapi uvicorn onnxruntime numpy scipy pytest httpx torch torchvision locust
+
+      - name: Run test suite
+        run: python -m pytest lab10/tests -v
+
+      - name: Deliberate failure demonstration
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.demonstrate_failure }}
+        run: |
+          echo "This failure is intentional and requested for Lab 10 evidence."
+          python -c "raise SystemExit('Intentional CI failure demonstration')"
